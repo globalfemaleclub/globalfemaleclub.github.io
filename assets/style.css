@@ -10,8 +10,8 @@ a{color:inherit}img{display:block;max-width:100%;height:auto}
 .btn.white{background:#fff;color:#132149;border-color:#fff}.btn.white:hover{background:#dfe6f3}
 .hero{position:relative;background:#132149;color:#fff;overflow:hidden}
 .hero .ph{position:absolute;inset:0 0 0 auto;width:58%;clip-path:polygon(26% 0,100% 0,100% 100%,0 100%)}
-.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 58%}
-.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(#0d1733b3,#0d173326 55%)}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:60% 30%}
+.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(#0d173380,#0d17331a 55%)}
 .hero .w{position:relative;min-height:min(620px,82vh);display:flex;flex-direction:column;justify-content:space-between;gap:44px;padding-block:32px 48px}
 .hero .t{max-width:min(470px,36vw)}.hero .logo{width:104px}
 .hero h1{color:#fff;font-size:clamp(44px,5.4vw,72px);line-height:1.02}.hero p{font-size:clamp(20px,2vw,25px);line-height:1.35;margin:16px 0 30px}
@@ -30,7 +30,7 @@ a{color:inherit}img{display:block;max-width:100%;height:auto}
 .club{background:#132149;color:#fff;padding-block:clamp(52px,7vw,88px)}.club .w{display:flex;justify-content:space-between;align-items:center;gap:36px;flex-wrap:wrap}
 .club p{font-size:clamp(24px,3vw,36px);line-height:1.25;max-width:720px;text-wrap:balance}
 @media(max-width:760px){.hero .ph{position:relative;width:100%;height:min(84vw,46vh);clip-path:polygon(0 0,100% 0,100% 80%,0 100%)}
-.hero .t{max-width:none}.hero .w{min-height:0;padding-block:18px 44px;gap:0}.hero .logo{position:absolute;top:calc(-1*min(84vw,46vh) + 20px);width:84px}
+.hero .t{max-width:none}.hero .w{min-height:0;padding-block:18px 44px;gap:0}.hero .logo{position:absolute;top:calc(-1*min(84vw,46vh) + 18px);width:140px}
 .grid{grid-template-columns:minmax(0,1fr);gap:0}.card{display:grid;grid-template-columns:112px minmax(0,1fr);column-gap:18px;padding-block:22px;border-top:1px solid #d5d8e0;align-content:start}
 .card img{grid-row:1/6;box-shadow:0 6px 16px #13214929}.card .q{font-size:18px;margin:0 0 8px}.card h3{font-size:16px}.card .d{display:none}.card .go{margin-top:8px;font-size:16px}
 .one{grid-template-columns:minmax(0,1fr)}.one .cov img{max-width:250px}.acts .btn{width:100%}}
